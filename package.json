@@ -1,0 +1,14 @@
+{
+  "name": "netlify-notion-lead-capture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A contact form that saves each lead as a row in a Notion database, through one Netlify function.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
