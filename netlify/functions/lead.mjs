@@ -31,7 +31,8 @@ export const handler = async (event) => {
 
   if (process.env.ALLOWED_ORIGIN) {
     const from = event.headers?.origin || event.headers?.Origin || "";
-    if (from && from !== process.env.ALLOWED_ORIGIN) {
+    // A browser always sends Origin on a cross-site POST. A request without one is not from your form.
+    if (from !== process.env.ALLOWED_ORIGIN) {
       return reply(403, { ok: false, error: "This form is not allowed to post here." });
     }
   }

@@ -74,6 +74,8 @@ curl -i -X POST https://YOUR-SITE.example.com/api/lead \
   -d '{"name":"Test Person","email":"test@example.com","phone":"555-0100","message":"Testing the form."}'
 ```
 
+If you set `ALLOWED_ORIGIN`, add `-H "Origin: <that value>"` to the command. The function refuses a request whose Origin is missing or different.
+
 You should get `200` with `{"ok":true}` and see a new row in Notion. Then submit the form in a browser once.
 
 | Response | Meaning |
